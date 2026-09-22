@@ -32,3 +32,10 @@ Use the follow-up box at the bottom to refine the results without starting a new
 - **"AI search failed"** - usually a network or endpoint problem. Check the Base URL and that your local server (if you're using one) is actually running.
 - **An authentication warning** - your endpoint rejected the request, most likely over the API key. Add one (or double check it), or leave it blank if your server doesn't need one.
 - **No matches found** - the model didn't recognize a real, resolvable reference in its answer. The raw response is shown for diagnostic purposes so you can see what it actually said.
+
+## Pages
+
+- **[[Installation]]** - installing the Snap, first launch
+- **[[AI Integration]]** - connecting your own AI endpoint for AI-assisted search
+- **[[Sync]]** - keeping your notes, tags, and highlights in sync across devices
+- **[[Landing Page Extras]]** - Church News, Come Follow Me, and Inspirational Message

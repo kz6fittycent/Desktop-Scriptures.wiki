@@ -32,3 +32,10 @@ The latest headline from [Church News](https://www.thechurchnews.com/)' own RSS 
 - All three re-fetch each time you return to the landing page, rather than caching for the session - each is a small, quick request, so this keeps whatever's shown current without adding session-state complexity.
 - If a fetch fails (e.g. no internet connection), the box just shows "Couldn't load..." rather than an error dialog - it won't interrupt anything else you're doing.
 - None of these send any of your own data anywhere - each only ever does a plain read of a public page.
+
+## Pages
+
+- **[[Installation]]** - installing the Snap, first launch
+- **[[AI Integration]]** - connecting your own AI endpoint for AI-assisted search
+- **[[Sync]]** - keeping your notes, tags, and highlights in sync across devices
+- **[[Landing Page Extras]]** - Church News, Come Follow Me, and Inspirational Message

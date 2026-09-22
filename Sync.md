@@ -24,3 +24,10 @@ Once a folder is set, use **Sync → Sync Now** any time to sync immediately. No
 - Sync is entirely opt-in - until you set a folder, nothing here does anything.
 - This only syncs your personal data (notes, tags, highlights) - not the scripture text itself, which already ships fully offline with the app.
 - If two devices edit the same thing while offline from each other, the sync merges by taking the most recent edit per item, not a full three-way merge - for anything you edit heavily on multiple devices, sync often to keep drift low.
+
+## Pages
+
+- **[[Installation]]** - installing the Snap, first launch
+- **[[AI Integration]]** - connecting your own AI endpoint for AI-assisted search
+- **[[Sync]]** - keeping your notes, tags, and highlights in sync across devices
+- **[[Landing Page Extras]]** - Church News, Come Follow Me, and Inspirational Message

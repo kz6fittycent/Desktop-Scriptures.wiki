@@ -18,8 +18,9 @@ Click into a volume to browse down to a chapter, or use the search bar in the to
 
 ![A chapter open with a highlight, chapter tags/note, and a verse note](images/chapter.png)
 
-From here, see:
+## Pages
 
-- **[[AI Integration]]** to set up natural-language search
-- **[[Sync]]** to keep your notes, tags, and highlights in sync across your own devices
-- **[[Landing Page Extras]]** to turn on Church News, Come Follow Me, or the Inspirational Message
+- **[[Installation]]** - installing the Snap, first launch
+- **[[AI Integration]]** - connecting your own AI endpoint for AI-assisted search
+- **[[Sync]]** - keeping your notes, tags, and highlights in sync across devices
+- **[[Landing Page Extras]]** - Church News, Come Follow Me, and Inspirational Message
