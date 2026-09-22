@@ -1,0 +1,25 @@
+# Installation
+
+Desktop Scriptures is published on the Snap Store, for Linux:
+
+```
+sudo snap install desktop-scriptures
+```
+
+That's it - no separate database download or setup step. The full text of every supported volume ships inside the Snap itself, so the app works completely offline from the very first launch.
+
+## First launch
+
+Opening the app for the first time takes you straight to the landing page - a grid of volumes (Holy Bible, The Book of Mormon, Doctrine and Covenants, Pearl of Great Price, Journal of Discourses, Lectures on Faith, Joseph Smith Translation) plus the Topical Guide. Scripture of the Day is on by default; everything else on the landing page (Church News, Come Follow Me, Inspirational Message) is opt-in and starts off, each showing a "click to enable" prompt until you turn it on.
+
+![Landing page with the Inspirational Message, Come Follow Me, Scripture of the Day, and Church News boxes](images/landing.png)
+
+Click into a volume to browse down to a chapter, or use the search bar in the top-right corner at any time (also reachable with `Ctrl+F`) to search verses, notes, and tags by keyword.
+
+![A chapter open with a highlight, chapter tags/note, and a verse note](images/chapter.png)
+
+From here, see:
+
+- **[[AI Integration]]** to set up natural-language search
+- **[[Sync]]** to keep your notes, tags, and highlights in sync across your own devices
+- **[[Landing Page Extras]]** to turn on Church News, Come Follow Me, or the Inspirational Message
