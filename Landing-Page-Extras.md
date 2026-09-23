@@ -13,6 +13,8 @@ Two ways to enable any of them:
 
 ![View menu showing the Show Church News Headline, Show Come Follow Me Helper, and Show Inspirational Message toggles](images/view-menu-toggles.png)
 
+(The fourth toggle in that screenshot, Show General Conference Reminder, is a separate feature - see [[General Conference Reminder]].)
+
 ## What each one shows
 
 ### Inspirational Message
@@ -39,3 +41,5 @@ The latest headline from [Church News](https://www.thechurchnews.com/)' own RSS 
 - **[[AI Integration]]** - connecting your own AI endpoint for AI-assisted search
 - **[[Sync]]** - keeping your notes, tags, and highlights in sync across devices
 - **[[Landing Page Extras]]** - Church News, Come Follow Me, and Inspirational Message
+- **[[Journal]]** - one searchable entry per day, optionally linked to a passage
+- **[[General Conference Reminder]]** - an opt-in heads-up before Conference starts

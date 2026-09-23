@@ -39,3 +39,5 @@ Use the follow-up box at the bottom to refine the results without starting a new
 - **[[AI Integration]]** - connecting your own AI endpoint for AI-assisted search
 - **[[Sync]]** - keeping your notes, tags, and highlights in sync across devices
 - **[[Landing Page Extras]]** - Church News, Come Follow Me, and Inspirational Message
+- **[[Journal]]** - one searchable entry per day, optionally linked to a passage
+- **[[General Conference Reminder]]** - an opt-in heads-up before Conference starts

@@ -10,7 +10,7 @@ That's it - no separate database download or setup step. The full text of every 
 
 ## First launch
 
-Opening the app for the first time takes you straight to the landing page - a grid of volumes (Holy Bible, The Book of Mormon, Doctrine and Covenants, Pearl of Great Price, Journal of Discourses, Lectures on Faith, Joseph Smith Translation) plus the Topical Guide. Scripture of the Day is on by default; everything else on the landing page (Church News, Come Follow Me, Inspirational Message) is opt-in and starts off, each showing a "click to enable" prompt until you turn it on.
+Opening the app for the first time takes you straight to the landing page - a grid of volumes (Holy Bible, The Book of Mormon, Doctrine and Covenants, Pearl of Great Price, Journal of Discourses, Lectures on Faith, Joseph Smith Translation) plus the Topical Guide. Scripture of the Day is on by default; everything else on the landing page (Church News, Come Follow Me, Inspirational Message) is opt-in and starts off, each showing a "click to enable" prompt until you turn it on. The [[Journal]], reachable from its own menu item, is available right away - no opt-in needed, since it never talks to the network at all.
 
 ![Landing page with the Inspirational Message, Come Follow Me, Scripture of the Day, and Church News boxes](images/landing.png)
 
@@ -24,3 +24,5 @@ Click into a volume to browse down to a chapter, or use the search bar in the to
 - **[[AI Integration]]** - connecting your own AI endpoint for AI-assisted search
 - **[[Sync]]** - keeping your notes, tags, and highlights in sync across devices
 - **[[Landing Page Extras]]** - Church News, Come Follow Me, and Inspirational Message
+- **[[Journal]]** - one searchable entry per day, optionally linked to a passage
+- **[[General Conference Reminder]]** - an opt-in heads-up before Conference starts

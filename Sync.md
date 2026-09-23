@@ -1,6 +1,6 @@
 # Sync
 
-Desktop Scriptures can keep your notes, tags, and highlights in sync across your own devices - without talking to any cloud service itself. Instead, it points at a folder that some other program (Nextcloud, Dropbox, OneDrive, Google Drive, or similar) already keeps synced on your machine, and reads/writes a few small files there. The app never uploads or downloads anything directly; that's entirely the cloud client's job.
+Desktop Scriptures can keep your notes, tags, highlights, and [[Journal]] entries in sync across your own devices - without talking to any cloud service itself. Instead, it points at a folder that some other program (Nextcloud, Dropbox, OneDrive, Google Drive, or similar) already keeps synced on your machine, and reads/writes a few small files there. The app never uploads or downloads anything directly; that's entirely the cloud client's job.
 
 ## Setting it up
 
@@ -22,7 +22,7 @@ Once a folder is set, use **Sync → Sync Now** any time to sync immediately. No
 ## Notes
 
 - Sync is entirely opt-in - until you set a folder, nothing here does anything.
-- This only syncs your personal data (notes, tags, highlights) - not the scripture text itself, which already ships fully offline with the app.
+- This only syncs your personal data (notes, tags, highlights, Journal entries) - not the scripture text itself, which already ships fully offline with the app.
 - If two devices edit the same thing while offline from each other, the sync merges by taking the most recent edit per item, not a full three-way merge - for anything you edit heavily on multiple devices, sync often to keep drift low.
 
 ## Pages
@@ -31,3 +31,5 @@ Once a folder is set, use **Sync → Sync Now** any time to sync immediately. No
 - **[[AI Integration]]** - connecting your own AI endpoint for AI-assisted search
 - **[[Sync]]** - keeping your notes, tags, and highlights in sync across devices
 - **[[Landing Page Extras]]** - Church News, Come Follow Me, and Inspirational Message
+- **[[Journal]]** - one searchable entry per day, optionally linked to a passage
+- **[[General Conference Reminder]]** - an opt-in heads-up before Conference starts
