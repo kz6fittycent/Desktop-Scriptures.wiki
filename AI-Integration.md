@@ -40,6 +40,7 @@ Use the follow-up box at the bottom to refine the results without starting a new
 - **[[Sync]]** - keeping your notes, tags, and highlights in sync across devices
 - **[[Landing Page Extras]]** - Church News, Come Follow Me, and Inspirational Message
 - **[[Journal]]** - one searchable entry per day, optionally linked to a passage
+- **[[Listen]]** - have any chapter read aloud, verse by verse, in a choice of 4 offline voices
 - **[[General Conference Reminder]]** - an opt-in heads-up before Conference starts
 - **[[Temple Recommend Reminder]]** - an opt-in, offline heads-up before your recommend expires
 - **[[Family History Reminder]]** - an opt-in nudge at random, spaced-out intervals

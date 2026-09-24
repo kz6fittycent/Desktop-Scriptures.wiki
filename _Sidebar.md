@@ -6,6 +6,7 @@
 - [Sync](Sync)
 - [Landing Page Extras](Landing-Page-Extras)
 - [Journal](Journal)
+- [Listen](Listen)
 - [General Conference Reminder](General-Conference-Reminder)
 - [Temple Recommend Reminder](Temple-Recommend-Reminder)
 - [Family History Reminder](Family-History-Reminder)
