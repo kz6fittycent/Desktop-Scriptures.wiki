@@ -21,7 +21,7 @@ Click **Test Connection** to confirm the app can actually reach your endpoint be
 
 ## Using it
 
-Once enabled, just type a full question into the search bar (in your own words, not keywords) and press Enter. Matching scripture appears under "Suggested by AI," and any General Conference talks already known to cite a suggested verse are shown right below it. A local keyword search still runs alongside it, so you get both.
+Once enabled, just type a full question into the search bar (in your own words, not keywords) and press Enter. Matching scripture appears under "Suggested by AI," and any General Conference talks or Liahona articles already known to cite a suggested verse are shown right below it, each labeled by source. A local keyword search still runs alongside it, so you get both.
 
 ![AI-assisted search answering a natural-language question, then narrowed with a follow-up](images/ai-search.png)
 
