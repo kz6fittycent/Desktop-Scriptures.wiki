@@ -14,7 +14,7 @@ Check **Remind me before it expires** and set your recommend's actual expiration
 
 ![Temple Recommend reminder popup showing days remaining and a dismiss checkbox](images/temple-recommend-dialog.png)
 
-It shows at most once per day, starting about two months before the date you entered - and keeps showing every day after that if it lapses before you renew, since a lapsed recommend matters more than a merely-upcoming one.
+It shows at most once per day, starting about four weeks before the date you entered - and keeps showing every day after that if it lapses before you renew, since a lapsed recommend matters more than a merely-upcoming one.
 
 **Don't remind me again** dismisses it for that specific expiration date only. Once you renew and come back to update the date (same menu item), it resets automatically - the dismissal only ever applies to the date it was set against.
 
