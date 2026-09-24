@@ -14,10 +14,11 @@ This wiki covers setup and configuration for anything beyond "install and start 
 - **[[Landing Page Extras]]** - Church News, Come Follow Me, and Inspirational Message
 - **[[Journal]]** - one searchable entry per day, optionally linked to a passage
 - **[[General Conference Reminder]]** - an opt-in heads-up before Conference starts
+- **[[Temple Recommend Reminder]]** - an opt-in, offline heads-up before your recommend expires
 
 ## A note on privacy
 
-Nothing in this app talks to the network unless you specifically turn it on. Reading, notes, tags, highlighting, the Journal, search, and the Topical Guide are all fully offline, always. Sync, the three landing-page extras (Church News, Come Follow Me, Inspirational Message), and the General Conference reminder are each their own opt-in toggle, off by default - see their pages above for exactly what each one does when enabled.
+Nothing in this app talks to the network unless you specifically turn it on. Reading, notes, tags, highlighting, the Journal, search, and the Topical Guide are all fully offline, always. Sync, the three landing-page extras (Church News, Come Follow Me, Inspirational Message), and the General Conference reminder are each their own opt-in toggle, off by default - see their pages above for exactly what each one does when enabled. The Temple Recommend reminder is opt-in the same way, but doesn't even use the network when it's on - it only ever compares the date you enter to today's date.
 
 ## Questions or issues
 

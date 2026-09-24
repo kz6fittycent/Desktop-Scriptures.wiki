@@ -7,5 +7,6 @@
 - [Landing Page Extras](Landing-Page-Extras)
 - [Journal](Journal)
 - [General Conference Reminder](General-Conference-Reminder)
+- [Temple Recommend Reminder](Temple-Recommend-Reminder)
 
 [Report an issue](https://github.com/kz6fittycent/Desktop-Scriptures/issues)

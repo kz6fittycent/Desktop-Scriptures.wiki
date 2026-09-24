@@ -36,3 +36,4 @@ Journal entries sync across your devices through the same [[Sync]] mechanism as 
 - **[[Landing Page Extras]]** - Church News, Come Follow Me, and Inspirational Message
 - **[[Journal]]** - one searchable entry per day, optionally linked to a passage
 - **[[General Conference Reminder]]** - an opt-in heads-up before Conference starts
+- **[[Temple Recommend Reminder]]** - an opt-in, offline heads-up before your recommend expires

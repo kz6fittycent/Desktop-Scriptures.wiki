@@ -13,7 +13,7 @@ Two ways to enable any of them:
 
 ![View menu showing the Show Church News Headline, Show Come Follow Me Helper, and Show Inspirational Message toggles](images/view-menu-toggles.png)
 
-(The fourth toggle in that screenshot, Show General Conference Reminder, is a separate feature - see [[General Conference Reminder]].)
+(The last two items in that screenshot - Show General Conference Reminder and Temple Recommend Reminder... - are separate features, covered on their own pages: [[General Conference Reminder]] and [[Temple Recommend Reminder]].)
 
 ## What each one shows
 
@@ -43,3 +43,4 @@ The latest headline from [Church News](https://www.thechurchnews.com/)' own RSS 
 - **[[Landing Page Extras]]** - Church News, Come Follow Me, and Inspirational Message
 - **[[Journal]]** - one searchable entry per day, optionally linked to a passage
 - **[[General Conference Reminder]]** - an opt-in heads-up before Conference starts
+- **[[Temple Recommend Reminder]]** - an opt-in, offline heads-up before your recommend expires
