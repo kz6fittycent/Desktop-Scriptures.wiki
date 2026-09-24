@@ -27,3 +27,4 @@ The dates come from the Church's own broadcasts page, not a guess - so if a part
 - **[[Journal]]** - one searchable entry per day, optionally linked to a passage
 - **[[General Conference Reminder]]** - an opt-in heads-up before Conference starts
 - **[[Temple Recommend Reminder]]** - an opt-in, offline heads-up before your recommend expires
+- **[[Family History Reminder]]** - an opt-in nudge at random, spaced-out intervals

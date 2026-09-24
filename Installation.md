@@ -27,3 +27,4 @@ Click into a volume to browse down to a chapter, or use the search bar in the to
 - **[[Journal]]** - one searchable entry per day, optionally linked to a passage
 - **[[General Conference Reminder]]** - an opt-in heads-up before Conference starts
 - **[[Temple Recommend Reminder]]** - an opt-in, offline heads-up before your recommend expires
+- **[[Family History Reminder]]** - an opt-in nudge at random, spaced-out intervals

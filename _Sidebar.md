@@ -8,5 +8,6 @@
 - [Journal](Journal)
 - [General Conference Reminder](General-Conference-Reminder)
 - [Temple Recommend Reminder](Temple-Recommend-Reminder)
+- [Family History Reminder](Family-History-Reminder)
 
 [Report an issue](https://github.com/kz6fittycent/Desktop-Scriptures/issues)
