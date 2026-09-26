@@ -1,6 +1,6 @@
 # Desktop Scriptures Wiki
 
-Desktop Scriptures is an unofficial, offline-first desktop reader for the Bible, Book of Mormon, Doctrine and Covenants, Pearl of Great Price, Journal of Discourses, Lectures on Faith, and the Joseph Smith Translation - with personal notes, tags, verse highlighting, a searchable Journal, keyword search, a Topical Guide, General Conference and Liahona citations, cloud-folder sync, offline text-to-speech, and a handful of opt-in extras.
+Desktop Scriptures is an unofficial, offline-first desktop reader for the Bible, Book of Mormon, Doctrine and Covenants, Pearl of Great Price, Journal of Discourses, Lectures on Faith, and the Joseph Smith Translation - with personal notes, tags, verse highlighting, a searchable Journal, keyword search, a Topical Guide, a Cross-references tab pointing out known parallel passages elsewhere in the corpus, General Conference and Liahona citations, cloud-folder sync, offline text-to-speech, and a handful of opt-in extras.
 
 This wiki covers setup and configuration for anything beyond "install and start reading" - the app itself explains most day-to-day features inline (tooltips, menu labels, etc.), so these pages focus on the parts that benefit from a walkthrough: connecting your own AI endpoint, setting up sync, the Journal, and the opt-in extras.
 
@@ -20,7 +20,7 @@ This wiki covers setup and configuration for anything beyond "install and start 
 
 ## A note on privacy
 
-Nothing in this app talks to the network unless you specifically turn it on. Reading, notes, tags, highlighting, the Journal, search, the Topical Guide, and [[Listen]] (text-to-speech) are all fully offline, always. Sync, the three landing-page extras (Church News, Come Follow Me, Inspirational Message), and the General Conference reminder are each their own opt-in toggle, off by default - see their pages above for exactly what each one does when enabled. The Temple Recommend reminder is opt-in the same way, but doesn't even use the network when it's on - it only ever compares the date you enter to today's date. The Family History reminder is opt-in too, and only reaches the network when you click its link to FamilySearch - the reminder itself, and the random scheduling behind it, is entirely local.
+Nothing in this app talks to the network unless you specifically turn it on. Reading, notes, tags, highlighting, the Journal, search, the Topical Guide, Cross-references, and [[Listen]] (text-to-speech) are all fully offline, always. Sync, the three landing-page extras (Church News, Come Follow Me, Inspirational Message), and the General Conference reminder are each their own opt-in toggle, off by default - see their pages above for exactly what each one does when enabled. The Temple Recommend reminder is opt-in the same way, but doesn't even use the network when it's on - it only ever compares the date you enter to today's date. The Family History reminder is opt-in too, and only reaches the network when you click its link to FamilySearch - the reminder itself, and the random scheduling behind it, is entirely local.
 
 ## Questions or issues
 
