@@ -6,9 +6,13 @@ It's entirely opt-in and bring-your-own-endpoint: nothing is sent anywhere until
 
 ## Setting it up
 
-Open **AI Integration → AI Settings...** from the menu bar.
+**Easiest: AI Integration → AI Setup Wizard...** finds AI servers already running on your computer (Ollama, an Ubuntu inference snap, LM Studio, and others), lets you pick a model from each one's own list, tests the connection, and turns everything on. Not sure which AI service or model to use? See **[[Choosing an AI Setup]]**, also linked from **AI Integration → AI Setup Guide...**.
 
-![AI Settings dialog - enable checkbox, base URL, API key, model, and a Test Connection button](images/ai-settings-dialog.png)
+![AI Setup Wizard - choosing where questions go, with two local servers found](images/ai-setup-wizard-chat.png)
+
+To set things up by hand instead, open **AI Integration → AI Settings...** from the menu bar.
+
+![AI Settings dialog - the enable switch, chat endpoint and model, and the optional study index settings](images/ai-settings-dialog.png)
 
 Fill in:
 
@@ -33,11 +37,19 @@ The study index lets AI features find passages by *meaning*, not just matching w
 
 Nothing is downloaded and nothing ships with the app - it's built on your own computer, through your own endpoint, only if you choose to.
 
+The AI Setup Wizard covers this too - its second step picks an embedding model, and shows the exact `ollama pull` command if Ollama doesn't have one yet:
+
+![AI Setup Wizard - choosing an embedding model for the study index](images/ai-setup-wizard-study-index.png)
+
+Or by hand:
+
 1. In **AI Integration → AI Settings...**, under **Study index**, fill in **Embedding model** - e.g. `text-embedding-3-small` on OpenAI, or `embeddinggemma` / `nomic-embed-text` on Ollama (run `ollama pull embeddinggemma` first). Chat models and embedding models are separate.
 2. If your chat endpoint doesn't offer embeddings - a local inference snap such as `gemma3`, for example - set **Embeddings URL** to one that does (e.g. Ollama's `http://localhost:11434/v1`). Leave it blank to use the same endpoint as chat. A separate Embeddings URL only ever uses its own **Embeddings API key**, never your chat key.
 3. Optionally set **Embedding dimensions** (e.g. `512`) if your provider supports it - OpenAI's `text-embedding-3` models do. It makes the index much smaller.
 4. Click **Test Embeddings** to confirm it works, then **OK**.
-5. Open **AI Integration → Build Study Index...**. It shows how much text will be sent (about 11.5 million tokens for everything) and how much disk space it'll use (about 150 MB at 512 dimensions), then click **Build**.
+5. Open **AI Integration → Build Study Index...**. It shows how much text will be sent (about 11 million tokens for everything) and how much disk space it'll use (about 250 MB with a local model like `embeddinggemma`, or about 210 MB with OpenAI at 512 dimensions), then click **Build**.
+
+![Study Index dialog - how much will be sent, disk space, and a Build button](images/study-index-dialog.png)
 
 A hosted endpoint usually finishes in minutes; a local server without a GPU can take hours. You can **Stop** (or just close the dialog) at any time - everything so far is kept, and **Resume** picks up where it left off. Running it again later only sends what's new or changed, like new notes. Changing the embedding model means rebuilding from scratch, since different models' results aren't comparable. **Delete Index** removes it from your computer.
 
@@ -52,6 +64,7 @@ A hosted endpoint usually finishes in minutes; a local server without a GPU can 
 
 - **[[Installation]]** - installing the Snap, first launch
 - **[[AI Integration]]** - connecting your own AI endpoint for AI-assisted search
+- **[[Choosing an AI Setup]]** - which AI service and models to use, with step-by-step setups
 - **[[Sync]]** - keeping your notes, tags, and highlights in sync across devices
 - **[[Landing Page Extras]]** - Church News, Come Follow Me, and Inspirational Message
 - **[[Journal]]** - one searchable entry per day, optionally linked to a passage

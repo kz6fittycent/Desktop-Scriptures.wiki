@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Installation](Installation)
 - [AI Integration](AI-Integration)
+- [Choosing an AI Setup](Choosing-an-AI-Setup)
 - [Sync](Sync)
 - [Landing Page Extras](Landing-Page-Extras)
 - [Journal](Journal)

@@ -22,6 +22,7 @@ Click the link to open [FamilySearch](https://www.familysearch.org). There's no 
 
 - **[[Installation]]** - installing the Snap, first launch
 - **[[AI Integration]]** - connecting your own AI endpoint for AI-assisted search
+- **[[Choosing an AI Setup]]** - which AI service and models to use, with step-by-step setups
 - **[[Sync]]** - keeping your notes, tags, and highlights in sync across devices
 - **[[Landing Page Extras]]** - Church News, Come Follow Me, and Inspirational Message
 - **[[Journal]]** - one searchable entry per day, optionally linked to a passage
