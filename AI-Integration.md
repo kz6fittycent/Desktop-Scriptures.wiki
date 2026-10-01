@@ -37,11 +37,12 @@ Once you've built a [study index](#study-index-optional), AI-assisted search use
 
 - **The index finds the sources; the AI only chooses among them.** Without an index, the AI has to *remember* where things are, and smaller models often remember wrong (asked about the Land of Bountiful, one suggested a vision of the spirit world). With one, passages are found by meaning from Desktop Scriptures' own library, and the AI can only pick from that list - it can't introduce anything that isn't there. If the AI doesn't answer usefully, you still get the index's own best matches, with a note saying so.
 - **More than scripture:** results can include Journal of Discourses passages, General Conference talks and Ensign/Liahona articles (by title - including searching for a talk by its name), Topical Guide topics, cross-references, and your own notes. Talks that cite a scripture result appear indented under it, labeled "Cited in."
+- **Results are ordered by source:** the Standard Works first, then General Conference talks, then Ensign/Liahona articles, then everything else (Journal of Discourses, Lectures on Faith, Topical Guide, cross-references, your notes). When relevant talks and articles exist, at least a couple of talks and one article are always included.
 - **Follow-ups that name a volume or kind of source filter the results directly:** "just the Book of Mormon," "only the D&C," "any conference talks?", "Ensign articles." ("Old Testament" and "New Testament" currently mean the whole Bible.)
 
 ![AI-assisted search with a study index - scripture, talks, and Journal of Discourses passages for a question about celestial marriage](images/ai-search-study-index.png)
 
-The Journal of Discourses is 19th-century preaching; its use of some terms differs from today's (for example, "celestial marriage" there often refers to plural marriage), so weigh those results accordingly.
+The Journal of Discourses is 19th-century preaching; its use of some terms differs from today's (for example, "celestial marriage" there often refers to plural marriage) - which is one reason it's listed after the Standard Works and modern Church sources.
 
 ## Study index (optional)
 
