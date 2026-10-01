@@ -27,10 +27,23 @@ Once enabled, just type a full question into the search bar (in your own words, 
 
 Use the follow-up box at the bottom to refine the results without starting a new search - "just the ones about baptism," "only from the Book of Mormon," and so on. Each follow-up appends to the same conversation thread.
 
+## Study index (optional)
+
+The study index lets AI features find passages by *meaning*, not just matching words - groundwork for the upcoming talk-prep helper. It covers every volume, the Journal of Discourses, Lectures on Faith, the Topical Guide, cross-references (including your own), General Conference talks and Ensign/Liahona articles (their titles and the verses they cite - never their text), and your notes. **Your Journal is never included.**
+
+Nothing is downloaded and nothing ships with the app - it's built on your own computer, through your own endpoint, only if you choose to.
+
+1. In **AI Integration → AI Settings...**, fill in **Embedding model** - e.g. `text-embedding-3-small` on OpenAI, or `nomic-embed-text` on Ollama (run `ollama pull nomic-embed-text` first). Chat models and embedding models are separate; if your endpoint doesn't offer embeddings, leave this blank.
+2. Optionally set **Embedding dimensions** (e.g. `512`) if your provider supports it - OpenAI's `text-embedding-3` models do. It makes the index much smaller.
+3. Open **AI Integration → Build Study Index...**. It shows how much text will be sent (about 11.5 million tokens for everything) and how much disk space it'll use (about 150 MB at 512 dimensions), then click **Build**.
+
+A hosted endpoint usually finishes in minutes; a local server without a GPU can take hours. You can **Stop** (or just close the dialog) at any time - everything so far is kept, and **Resume** picks up where it left off. Running it again later only sends what's new or changed, like new notes. Changing the embedding model means rebuilding from scratch, since different models' results aren't comparable. **Delete Index** removes it from your computer.
+
 ## Troubleshooting
 
 - **"AI search failed"** - usually a network or endpoint problem. Check the Base URL and that your local server (if you're using one) is actually running.
 - **An authentication warning** - your endpoint rejected the request, most likely over the API key. Add one (or double check it), or leave it blank if your server doesn't need one.
+- **Study index: "may not offer embeddings"** - the endpoint returned "not found" for embeddings. Check the Embedding model name, or that your provider offers an embeddings API at all.
 - **No matches found** - the model didn't recognize a real, resolvable reference in its answer. The raw response is shown for diagnostic purposes so you can see what it actually said.
 
 ## Pages
