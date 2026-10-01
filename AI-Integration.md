@@ -33,9 +33,11 @@ The study index lets AI features find passages by *meaning*, not just matching w
 
 Nothing is downloaded and nothing ships with the app - it's built on your own computer, through your own endpoint, only if you choose to.
 
-1. In **AI Integration → AI Settings...**, fill in **Embedding model** - e.g. `text-embedding-3-small` on OpenAI, or `nomic-embed-text` on Ollama (run `ollama pull nomic-embed-text` first). Chat models and embedding models are separate; if your endpoint doesn't offer embeddings, leave this blank.
-2. Optionally set **Embedding dimensions** (e.g. `512`) if your provider supports it - OpenAI's `text-embedding-3` models do. It makes the index much smaller.
-3. Open **AI Integration → Build Study Index...**. It shows how much text will be sent (about 11.5 million tokens for everything) and how much disk space it'll use (about 150 MB at 512 dimensions), then click **Build**.
+1. In **AI Integration → AI Settings...**, under **Study index**, fill in **Embedding model** - e.g. `text-embedding-3-small` on OpenAI, or `embeddinggemma` / `nomic-embed-text` on Ollama (run `ollama pull embeddinggemma` first). Chat models and embedding models are separate.
+2. If your chat endpoint doesn't offer embeddings - a local inference snap such as `gemma3`, for example - set **Embeddings URL** to one that does (e.g. Ollama's `http://localhost:11434/v1`). Leave it blank to use the same endpoint as chat. A separate Embeddings URL only ever uses its own **Embeddings API key**, never your chat key.
+3. Optionally set **Embedding dimensions** (e.g. `512`) if your provider supports it - OpenAI's `text-embedding-3` models do. It makes the index much smaller.
+4. Click **Test Embeddings** to confirm it works, then **OK**.
+5. Open **AI Integration → Build Study Index...**. It shows how much text will be sent (about 11.5 million tokens for everything) and how much disk space it'll use (about 150 MB at 512 dimensions), then click **Build**.
 
 A hosted endpoint usually finishes in minutes; a local server without a GPU can take hours. You can **Stop** (or just close the dialog) at any time - everything so far is kept, and **Resume** picks up where it left off. Running it again later only sends what's new or changed, like new notes. Changing the embedding model means rebuilding from scratch, since different models' results aren't comparable. **Delete Index** removes it from your computer.
 
@@ -43,7 +45,7 @@ A hosted endpoint usually finishes in minutes; a local server without a GPU can 
 
 - **"AI search failed"** - usually a network or endpoint problem. Check the Base URL and that your local server (if you're using one) is actually running.
 - **An authentication warning** - your endpoint rejected the request, most likely over the API key. Add one (or double check it), or leave it blank if your server doesn't need one.
-- **Study index: "may not offer embeddings"** - the endpoint returned "not found" for embeddings. Check the Embedding model name, or that your provider offers an embeddings API at all.
+- **Study index: "may not offer embeddings"** - the endpoint said it doesn't do embeddings, or doesn't know that model. Check the Embedding model name (on Ollama, `ollama pull` it first), or point **Embeddings URL** at an endpoint that offers embeddings.
 - **No matches found** - the model didn't recognize a real, resolvable reference in its answer. The raw response is shown for diagnostic purposes so you can see what it actually said.
 
 ## Pages
