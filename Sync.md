@@ -1,6 +1,6 @@
 # Sync
 
-Desktop Scriptures can keep your notes, tags, highlights, and [[Journal]] entries in sync across your own devices - without talking to any cloud service itself. Instead, it points at a folder that some other program (Nextcloud, Dropbox, OneDrive, Google Drive, or similar) already keeps synced on your machine, and reads/writes a few small files there. The app never uploads or downloads anything directly; that's entirely the cloud client's job.
+Desktop Scriptures can keep your notes, tags, highlights, [[Journal]] entries, and your own cross-references in sync across your own devices - without talking to any cloud service itself. Instead, it points at a folder that some other program (Nextcloud, Dropbox, OneDrive, Google Drive, or similar) already keeps synced on your machine, and reads/writes a few small files there. The app never uploads or downloads anything directly; that's entirely the cloud client's job.
 
 ## Setting it up
 
@@ -17,12 +17,12 @@ Repeat this on each device, pointing at the same cloud service, and they'll all 
 
 ## Running a sync
 
-Once a folder is set, use **Sync → Sync Now** any time to sync immediately. Notes, tags, and highlights merge across devices - nothing is silently overwritten, and a deletion on one device propagates to the others the same way an edit does.
+Once a folder is set, use **Sync → Sync Now** any time to sync immediately. Notes, tags, highlights, Journal entries, and your own cross-references merge across devices - nothing is silently overwritten, and a deletion on one device propagates to the others the same way an edit does.
 
 ## Notes
 
 - Sync is entirely opt-in - until you set a folder, nothing here does anything.
-- This only syncs your personal data (notes, tags, highlights, Journal entries) - not the scripture text itself, which already ships fully offline with the app.
+- This only syncs your personal data (notes, tags, highlights, Journal entries, your own cross-references) - not the scripture text itself, which already ships fully offline with the app.
 - If two devices edit the same thing while offline from each other, the sync merges by taking the most recent edit per item, not a full three-way merge - for anything you edit heavily on multiple devices, sync often to keep drift low.
 
 ## Pages
