@@ -9,6 +9,7 @@ This wiki covers setup and configuration for anything beyond "install and start 
 ## Pages
 
 - **[[Installation]]** - installing the Snap, first launch
+- **[[Word Study]]** - the Hebrew and Greek behind the English, Book of Mormon names, and Book of Mormon dates in Israel's calendar
 - **[[AI Integration]]** - connecting your own AI endpoint for AI-assisted search
 - **[[Choosing an AI Setup]]** - which AI service and models to use, with step-by-step setups
 - **[[Sync]]** - keeping your notes, tags, and highlights in sync across devices
@@ -26,3 +27,7 @@ Nothing in this app talks to the network unless you specifically turn it on. Rea
 ## Questions or issues
 
 Open an issue on the [GitHub repo](https://github.com/kz6fittycent/Desktop-Scriptures/issues).
+
+## Getting help
+
+In the app, **Help → Desktop Scriptures Help (Wiki)...** lists these pages, and **About** shows the version, licenses, and credits.

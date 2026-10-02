@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Installation](Installation)
+- [Word Study](Word-Study)
 - [AI Integration](AI-Integration)
 - [Choosing an AI Setup](Choosing-an-AI-Setup)
 - [Sync](Sync)
