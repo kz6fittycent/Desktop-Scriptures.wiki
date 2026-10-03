@@ -15,14 +15,14 @@ This wiki covers setup and configuration for anything beyond "install and start 
 - **[[Sync]]** - keeping your notes, tags, and highlights in sync across devices
 - **[[Landing Page Extras]]** - Church News, Come Follow Me, and Inspirational Message
 - **[[Journal]]** - one searchable entry per day, optionally linked to a passage
-- **[[Listen]]** - have any chapter read aloud, verse by verse, in a choice of 4 offline voices
+- **[[Listen]]** - have any chapter read aloud, verse by verse, in a choice of 4 voices (each downloaded once)
 - **[[General Conference Reminder]]** - an opt-in heads-up before Conference starts
 - **[[Temple Recommend Reminder]]** - an opt-in, offline heads-up before your recommend expires
 - **[[Family History Reminder]]** - an opt-in nudge at random, spaced-out intervals
 
 ## A note on privacy
 
-Nothing in this app talks to the network unless you specifically turn it on. Reading, notes, tags, highlighting, the Journal, search, the Topical Guide, Cross-references, Word Study, and [[Listen]] (text-to-speech) are all fully offline, always. Sync, the three landing-page extras (Church News, Come Follow Me, Inspirational Message), and the General Conference reminder are each their own opt-in toggle, off by default - see their pages above for exactly what each one does when enabled. The Temple Recommend reminder is opt-in the same way, but doesn't even use the network when it's on - it only ever compares the date you enter to today's date. The Family History reminder is opt-in too, and only reaches the network when you click its link to FamilySearch - the reminder itself, and the random scheduling behind it, is entirely local.
+Nothing in this app talks to the network unless you specifically turn it on. Reading, notes, tags, highlighting, the Journal, search, the Topical Guide, Cross-references, Word Study, and [[Listen]] (text-to-speech) are all fully offline - Listen's voices are a one-time download you start yourself, after which reading aloud is offline too. Sync, the three landing-page extras (Church News, Come Follow Me, Inspirational Message), and the General Conference reminder are each their own opt-in toggle, off by default - see their pages above for exactly what each one does when enabled. The Temple Recommend reminder is opt-in the same way, but doesn't even use the network when it's on - it only ever compares the date you enter to today's date. The Family History reminder is opt-in too, and only reaches the network when you click its link to FamilySearch - the reminder itself, and the random scheduling behind it, is entirely local.
 
 ## Questions or issues
 

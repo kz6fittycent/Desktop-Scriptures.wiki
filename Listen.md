@@ -1,10 +1,27 @@
 # Listen
 
-Have any chapter read aloud, verse by verse, with the current verse highlighted as it's spoken. On by default (no opt-in needed) and entirely offline - synthesis runs locally using [Piper](https://github.com/OHF-Voice/piper1-gpl), a small neural text-to-speech engine bundled with the app, so nothing is ever sent anywhere.
+Have any chapter read aloud, verse by verse, with the current verse highlighted as it's spoken. Speech is made on your own computer with [Piper](https://github.com/OHF-Voice/piper1-gpl), a small neural text-to-speech engine, so the text you listen to is never sent anywhere.
+
+## Getting a voice
+
+Voices aren't included with the app, so Listen needs a one-time download of a voice, about 63 MB. Afterwards it works offline.
+
+- **The first time you click ▶ Listen**, the app offers to download the selected voice. Say yes, wait a few seconds, and it starts reading.
+- **Or choose ahead of time:** open **Menu → Voice → Manage Voices...**. It lists all four voices, American or British English, each male or female, with **Download** and **Remove** buttons and a progress bar. Each voice also shows the recordings it was trained on.
+
+Voices come straight from Piper's voice collection on Hugging Face, and each download is checked against its known checksum before it's used. They're stored for your user only:
+
+| System | Folder |
+|---|---|
+| Linux (snap) | `~/snap/desktop-scriptures/common/voices` |
+| Windows | `%LOCALAPPDATA%\Desktop Scriptures\voices` |
+| macOS | `~/Library/Application Support/Desktop Scriptures/voices` |
+
+Updating or reinstalling the app keeps them.
 
 ## Choosing a voice
 
-Open **Menu → Voice** to pick from the 4 bundled voices - American or British English, each with a male and a female option:
+Pick a voice under **Menu → Voice**. Voices you haven't downloaded yet say **(not downloaded)**.
 
 ![Menu dropdown showing the Voice submenu](images/app-menu-voice.png)
 
@@ -27,7 +44,7 @@ Playback stops automatically if you navigate to a different chapter, and picks u
 - **[[Sync]]** - keeping your notes, tags, and highlights in sync across devices
 - **[[Landing Page Extras]]** - Church News, Come Follow Me, and Inspirational Message
 - **[[Journal]]** - one searchable entry per day, optionally linked to a passage
-- **[[Listen]]** - have any chapter read aloud, verse by verse, in a choice of 4 offline voices
+- **[[Listen]]** - have any chapter read aloud, verse by verse, in a choice of 4 voices (each downloaded once)
 - **[[General Conference Reminder]]** - an opt-in heads-up before Conference starts
 - **[[Temple Recommend Reminder]]** - an opt-in, offline heads-up before your recommend expires
 - **[[Family History Reminder]]** - an opt-in nudge at random, spaced-out intervals
