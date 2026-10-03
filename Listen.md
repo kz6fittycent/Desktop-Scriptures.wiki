@@ -16,7 +16,7 @@ Once it's on, every chapter has a **▶ Listen** button next to its title. Switc
 Voices aren't included with the app, so Listen needs a one-time download of a voice, about 63 MB. Afterwards it works offline. Download only the voice you want; you don't need all four.
 
 - **The first time you click ▶ Listen**, the app offers to download the selected voice. Say yes, wait a few seconds, and it starts reading.
-- **Or choose ahead of time:** open **Menu → Voice → Download Voices...**. It lists all four voices, American or British English, each male or female, with **Download** and **Remove** buttons and a progress bar. Each voice also shows the recordings it was trained on.
+- **Or choose ahead of time:** open **Menu → Voice → Download or Remove Voices...**. It lists all four voices, American or British English, each male or female, with **Download** and **Remove** buttons and a progress bar. Each voice also shows the recordings it was trained on.
 
 Voices come straight from Piper's voice collection on Hugging Face, and each download is checked against its known checksum before it's used. They're stored for your user only:
 
