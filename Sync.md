@@ -4,7 +4,7 @@ Desktop Scriptures can keep your notes, tags, highlights, [[Journal]] entries, a
 
 ## Setting it up
 
-Open **Sync → Sync Options...** from the menu bar.
+Open **Menu → Sync → Sync Options...**.
 
 ![Sync Options dialog - choice of cloud service, folder location, and folder name](images/sync-options-dialog.png)
 
@@ -17,7 +17,7 @@ Repeat this on each device, pointing at the same cloud service, and they'll all 
 
 ## Running a sync
 
-Once a folder is set, use **Sync → Sync Now** any time to sync immediately. Notes, tags, highlights, Journal entries, and your own cross-references merge across devices - nothing is silently overwritten, and a deletion on one device propagates to the others the same way an edit does.
+Once a folder is set, use **Menu → Sync → Sync Now** any time to sync immediately. Notes, tags, highlights, Journal entries, and your own cross-references merge across devices - nothing is silently overwritten, and a deletion on one device propagates to the others the same way an edit does.
 
 ## Notes
 

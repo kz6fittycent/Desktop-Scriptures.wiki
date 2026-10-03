@@ -2,7 +2,7 @@
 
 Desktop Scriptures' AI features run on an AI service **you** choose - a hosted one like OpenAI, or a model running on your own computer. This page explains what each piece is for and walks through setups that work well.
 
-**The quickest way:** open **AI Integration → AI Setup Wizard...**. It finds AI servers already running on your computer, lists their models so you can pick instead of typing, tests each connection, and tells you exactly what to install if something's missing. The rest of this page explains the choices it offers.
+**The quickest way:** open **Menu → AI Integration → AI Setup Wizard...**. It finds AI servers already running on your computer, lists their models so you can pick instead of typing, tests each connection, and tells you exactly what to install if something's missing. The rest of this page explains the choices it offers.
 
 ## Two kinds of model
 
@@ -85,7 +85,7 @@ Anything that speaks the OpenAI-compatible API works: [LM Studio](https://lmstud
 
 ## Common questions
 
-**Can I remove one of my AI servers?** Check what each one is used for in **AI Integration → AI Settings...**: the **Base URL** server answers AI-assisted search; the **Embeddings URL** server (or the Base URL one, if Embeddings URL is blank) builds and searches the study index. Removing the chat server stops AI-assisted search until you point **Base URL** somewhere else; removing the embeddings server stops study index updates (searches fall back to matching words).
+**Can I remove one of my AI servers?** Check what each one is used for in **Menu → AI Integration → AI Settings...**: the **Base URL** server answers AI-assisted search; the **Embeddings URL** server (or the Base URL one, if Embeddings URL is blank) builds and searches the study index. Removing the chat server stops AI-assisted search until you point **Base URL** somewhere else; removing the embeddings server stops study index updates (searches fall back to matching words).
 
 **Does the study index need AI-assisted search turned on?** Yes - the AI Setup Wizard turns it on for you.
 

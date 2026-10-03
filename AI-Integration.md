@@ -6,11 +6,11 @@ It's entirely opt-in and bring-your-own-endpoint: nothing is sent anywhere until
 
 ## Setting it up
 
-**Easiest: AI Integration → AI Setup Wizard...** finds AI servers already running on your computer (Ollama, an Ubuntu inference snap, LM Studio, and others), lets you pick a model from each one's own list, tests the connection, and turns everything on. Not sure which AI service or model to use? See **[[Choosing an AI Setup]]**, also linked from **AI Integration → AI Setup Guide...**.
+**Easiest: Menu → AI Integration → AI Setup Wizard...** finds AI servers already running on your computer (Ollama, an Ubuntu inference snap, LM Studio, and others), lets you pick a model from each one's own list, tests the connection, and turns everything on. Not sure which AI service or model to use? See **[[Choosing an AI Setup]]**, also linked from **Menu → AI Integration → AI Setup Guide...**.
 
 ![AI Setup Wizard - choosing where questions go, with two local servers found](images/ai-setup-wizard-chat.png)
 
-To set things up by hand instead, open **AI Integration → AI Settings...** from the menu bar.
+To set things up by hand instead, open **Menu → AI Integration → AI Settings...**.
 
 ![AI Settings dialog - the enable switch, chat endpoint and model, and the optional study index settings](images/ai-settings-dialog.png)
 
@@ -57,11 +57,11 @@ The AI Setup Wizard covers this too - its second step picks an embedding model, 
 
 Or by hand:
 
-1. In **AI Integration → AI Settings...**, under **Study index**, fill in **Embedding model** - e.g. `text-embedding-3-small` on OpenAI, or `embeddinggemma` / `nomic-embed-text` on Ollama (run `ollama pull embeddinggemma` first). Chat models and embedding models are separate.
+1. In **Menu → AI Integration → AI Settings...**, under **Study index**, fill in **Embedding model** - e.g. `text-embedding-3-small` on OpenAI, or `embeddinggemma` / `nomic-embed-text` on Ollama (run `ollama pull embeddinggemma` first). Chat models and embedding models are separate.
 2. If your chat endpoint doesn't offer embeddings - a local inference snap such as `gemma3`, for example - set **Embeddings URL** to one that does (e.g. Ollama's `http://localhost:11434/v1`). Leave it blank to use the same endpoint as chat. A separate Embeddings URL only ever uses its own **Embeddings API key**, never your chat key.
 3. Optionally set **Embedding dimensions** (e.g. `512`) if your provider supports it - OpenAI's `text-embedding-3` models do. It makes the index much smaller.
 4. Click **Test Embeddings** to confirm it works, then **OK**.
-5. Open **AI Integration → Build Study Index...**. It shows how much text will be sent (about 11 million tokens for everything) and how much disk space it'll use (about 250 MB with a local model like `embeddinggemma`, or about 210 MB with OpenAI at 512 dimensions), then click **Build**.
+5. Open **Menu → AI Integration → Build Study Index...**. It shows how much text will be sent (about 11 million tokens for everything) and how much disk space it'll use (about 250 MB with a local model like `embeddinggemma`, or about 210 MB with OpenAI at 512 dimensions), then click **Build**.
 
 ![Study Index dialog - how much will be sent, disk space, and a Build button](images/study-index-dialog.png)
 

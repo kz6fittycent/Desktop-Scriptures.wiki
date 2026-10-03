@@ -4,7 +4,7 @@ An opt-in heads-up that Conference is coming up, shown once a day in the roughly
 
 ## Turning it on
 
-Open **View → Show General Conference Reminder** from the menu bar.
+Open **Menu → View → Show General Conference Reminder**.
 
 ![View menu showing the Show General Conference Reminder toggle, alongside the other opt-in extras](images/view-menu-toggles.png)
 

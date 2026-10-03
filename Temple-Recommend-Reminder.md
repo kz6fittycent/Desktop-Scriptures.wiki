@@ -4,7 +4,7 @@ An opt-in heads-up before your temple recommend expires. Off by default, like th
 
 ## Setting it up
 
-Open **View → Temple Recommend Reminder...** from the menu bar.
+Open **Menu → View → Temple Recommend Reminder...**.
 
 ![View menu showing the Temple Recommend Reminder... item, alongside the other opt-in extras](images/view-menu-toggles.png)
 

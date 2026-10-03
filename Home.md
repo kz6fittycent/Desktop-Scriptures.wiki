@@ -30,4 +30,4 @@ Open an issue on the [GitHub repo](https://github.com/kz6fittycent/Desktop-Scrip
 
 ## Getting help
 
-In the app, **Help → Desktop Scriptures Help (Wiki)...** lists these pages, and **About** shows the version, licenses, and credits.
+In the app, **Menu → Help (Wiki)...** lists these pages, and **Menu → About** shows the version, licenses, and credits.

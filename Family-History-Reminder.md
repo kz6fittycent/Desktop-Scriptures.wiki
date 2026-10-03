@@ -6,7 +6,7 @@ Unlike General Conference or Temple Recommend, this one isn't tied to any partic
 
 ## Turning it on
 
-Open **View → Family History Reminder** from the menu bar - a plain on/off toggle, nothing to configure.
+Open **Menu → View → Family History Reminder** - a plain on/off toggle, nothing to configure.
 
 ![View menu showing the Family History Reminder toggle, alongside the other opt-in extras](images/view-menu-toggles.png)
 

@@ -6,7 +6,7 @@ The Journal is one free-text entry per calendar day - a personal diary, separate
 
 ## Writing an entry
 
-Open **Journal** from the menu bar. It always opens to today. Just start typing - the entry autosaves a moment after you stop, the same way chapter and verse notes do. There's no save button.
+Open **Menu → Journal**. It always opens to today. Just start typing - the entry autosaves a moment after you stop, the same way chapter and verse notes do. There's no save button.
 
 Clearing an entry's text back to empty deletes it - the same "empty means delete" convention notes use.
 
