@@ -34,7 +34,14 @@ On macOS, the app's menus are in the menu bar at the top of the screen, as usual
 
 ## First launch
 
-Opening the app for the first time takes you straight to the landing page - a grid of volumes (Holy Bible, The Book of Mormon, Doctrine and Covenants, Pearl of Great Price, Journal of Discourses, Lectures on Faith, Joseph Smith Translation) plus the Topical Guide. Scripture of the Day is on by default; everything else on the landing page (Church News, Come Follow Me, Inspirational Message) is opt-in and starts off, each showing a "click to enable" prompt until you turn it on. The [[Journal]], reachable from its own menu item, is available right away - no opt-in needed, since it never talks to the network at all.
+The first time you open the app, a short **Welcome** window walks through the optional extras:
+
+- switching on **Listen** and downloading a voice;
+- setting up **AI-assisted search**.
+
+Skip any step, or close it. Switch on **Don't show this at startup again** to stop it appearing; it's always under **Menu → Welcome...**.
+
+Behind it is the landing page - a grid of volumes (Holy Bible, The Book of Mormon, Doctrine and Covenants, Pearl of Great Price, Journal of Discourses, Lectures on Faith, Joseph Smith Translation) plus the Topical Guide. Scripture of the Day is on by default; everything else on the landing page (Church News, Come Follow Me, Inspirational Message) is opt-in and starts off, each showing a "click to enable" prompt until you turn it on. The [[Journal]], reachable from its own menu item, is available right away - no opt-in needed, since it never talks to the network at all.
 
 ![Landing page with the Inspirational Message, Come Follow Me, Scripture of the Day, and Church News boxes](images/landing.png)
 

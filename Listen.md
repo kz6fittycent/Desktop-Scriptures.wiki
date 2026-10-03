@@ -2,12 +2,21 @@
 
 Have any chapter read aloud, verse by verse, with the current verse highlighted as it's spoken. Speech is made on your own computer with [Piper](https://github.com/OHF-Voice/piper1-gpl), a small neural text-to-speech engine, so the text you listen to is never sent anywhere.
 
+## Turning it on
+
+Listen is off until you switch it on, so the reading view stays uncluttered. Switch it on in either of these places:
+
+- **Menu → Voice → Show Listen Controls**
+- the **Listen** step of the Welcome window. It appears the first time you open the app, and any time from **Menu → Welcome...**.
+
+Once it's on, every chapter has a **▶ Listen** button next to its title. Switching it off hides the button again.
+
 ## Getting a voice
 
-Voices aren't included with the app, so Listen needs a one-time download of a voice, about 63 MB. Afterwards it works offline.
+Voices aren't included with the app, so Listen needs a one-time download of a voice, about 63 MB. Afterwards it works offline. Download only the voice you want; you don't need all four.
 
 - **The first time you click ▶ Listen**, the app offers to download the selected voice. Say yes, wait a few seconds, and it starts reading.
-- **Or choose ahead of time:** open **Menu → Voice → Manage Voices...**. It lists all four voices, American or British English, each male or female, with **Download** and **Remove** buttons and a progress bar. Each voice also shows the recordings it was trained on.
+- **Or choose ahead of time:** open **Menu → Voice → Download Voices...**. It lists all four voices, American or British English, each male or female, with **Download** and **Remove** buttons and a progress bar. Each voice also shows the recordings it was trained on.
 
 Voices come straight from Piper's voice collection on Hugging Face, and each download is checked against its known checksum before it's used. They're stored for your user only:
 
