@@ -1,5 +1,7 @@
 # Installation
 
+## Linux
+
 Desktop Scriptures is published on the Snap Store, for Linux:
 
 ```
@@ -7,6 +9,28 @@ sudo snap install desktop-scriptures
 ```
 
 That's it - no separate database download or setup step. The full text of every supported volume ships inside the Snap itself, so the app works completely offline from the very first launch.
+
+## Windows and macOS (in testing)
+
+Test builds for **Windows 11** (64-bit) and **macOS on Apple Silicon** (M1 or newer) come from every change to the app. The newest is in the latest issue labeled [desktop-testing](https://github.com/kz6fittycent/Desktop-Scriptures/issues?q=label%3Adesktop-testing), with download links. Like the snap, each includes everything and works offline.
+
+The builds aren't code-signed yet, so each system asks once before opening them:
+
+**Windows**
+
+1. Download `Desktop-Scriptures-<version>-windows-x64-setup.exe` and open it.
+2. Windows shows **"Windows protected your PC"**. Click **More info**, then **Run anyway**.
+3. Click through the installer. No administrator password is needed. Desktop Scriptures then appears in the Start menu.
+
+**macOS**
+
+1. Download `Desktop-Scriptures-<version>-macos-arm64.dmg`, open it, and drag **Desktop Scriptures** into **Applications**.
+2. Open the app. The first time, macOS refuses.
+3. Go to **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to Desktop Scriptures. After that it opens normally.
+
+Your notes, highlights, and study index are kept in `%APPDATA%\Desktop Scriptures` on Windows, and in `~/Library/Application Support/Desktop Scriptures` on macOS. Uninstalling or updating the app leaves them in place.
+
+On macOS, the app's menus are in the menu bar at the top of the screen, as usual for Mac apps, rather than in the window.
 
 ## First launch
 
