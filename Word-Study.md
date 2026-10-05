@@ -12,7 +12,9 @@ The **Word Study** tab, in the panel beside any chapter, shows the words behind 
 
 Look up an English word to see each original-language word the King James Version translates that way. Reading the New Testament, Greek is listed first; reading the Old Testament, Hebrew and Aramaic come first. Picking a word shows its entry: the word in its own script, its pronunciation, its meaning, Strong's definition and derivation, and how the King James Version translates it. Strong's numbers in an entry (like *H4886*) are links to the word it comes from, and **Back** returns to where you were.
 
-These are the words the King James Version translates that way *in general*, not necessarily the exact word in one particular verse.
+**Right-clicked in the Bible or the Joseph Smith Translation, you get the exact word behind it in that verse.** It comes first, marked *In this verse* ("In John 3:16, \"loved\" translates…"), followed by the other words the King James Version translates that way. A word the translators supplied (printed in italics in many Bibles), or one the JST added, has no Hebrew or Greek behind it, so you get the general matches instead. Typed into the box, a word always shows the general matches.
+
+The word-by-word tags come from the CrossWire Bible Society and eBible.org's Strong's-numbered King James Version (public domain).
 
 Sources: Strong's Hebrew and Greek dictionaries in [Open Scriptures](https://github.com/openscriptures/strongs)' corrected editions (CC BY-SA), with short meanings from [STEP Bible](https://www.STEPBible.org) (Tyndale House, Cambridge; CC BY 4.0).
 
