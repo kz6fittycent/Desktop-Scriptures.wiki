@@ -37,11 +37,12 @@ On macOS, the app's menus are in the menu bar at the top of the screen, as usual
 The first time you open the app, a short **Welcome** window walks through the optional extras:
 
 - switching on **Listen** and downloading a voice;
+- showing the **additional books** - the Apocrypha, and Other Ancient Texts (1 Enoch and the Book of Jasher). They aren't considered part of the Standard Works, so they're hidden until you switch them on, here or any time under **Menu → Additional Books**. Once on, they appear in the library, search, AI search, and cross-references like any other volume; switching one off hides it again. The text is already in the app, so nothing is downloaded. If you've built a study index, the app offers to add the newly shown volume to it (only that volume's text is sent);
 - setting up **AI-assisted search**.
 
 Skip any step, or close it. Switch on **Don't show this at startup again** to stop it appearing; it's always under **Menu → Welcome...**.
 
-Behind it is the landing page - a grid of volumes (Holy Bible, The Book of Mormon, Doctrine and Covenants, Pearl of Great Price, Journal of Discourses, Lectures on Faith, Joseph Smith Translation) plus the Topical Guide. Scripture of the Day is on by default; everything else on the landing page (Church News, Come Follow Me, Inspirational Message) is opt-in and starts off, each showing a "click to enable" prompt until you turn it on. The [[Journal]], reachable from its own menu item, is available right away - no opt-in needed, since it never talks to the network at all.
+Behind it is the landing page - a grid of volumes (Holy Bible, The Book of Mormon, Doctrine and Covenants, Pearl of Great Price, Journal of Discourses, Lectures on Faith, Joseph Smith Translation, and the Apocrypha and Other Ancient Texts if you've switched them on) plus the Topical Guide. Scripture of the Day is on by default; everything else on the landing page (Church News, Come Follow Me, Inspirational Message) is opt-in and starts off, each showing a "click to enable" prompt until you turn it on. The [[Journal]], reachable from its own menu item, is available right away - no opt-in needed, since it never talks to the network at all.
 
 ![Landing page with the Inspirational Message, Come Follow Me, Scripture of the Day, and Church News boxes](images/landing.png)
 
