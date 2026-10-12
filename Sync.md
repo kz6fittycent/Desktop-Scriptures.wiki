@@ -17,7 +17,7 @@ Repeat this on each device, pointing at the same cloud service, and they'll all 
 
 ## Running a sync
 
-Once a folder is set, use **Menu → Sync → Sync Now** any time to sync immediately. Notes, tags, highlights, Journal entries, and your own cross-references merge across devices - nothing is silently overwritten, and a deletion on one device propagates to the others the same way an edit does.
+Once a folder is set, use **Menu → Sync → Sync Now** any time to sync immediately. Saved [[Talk Prep]] preparations sync too if you turn on **Menu → Sync → Sync Talk Prep Sessions** - on each device that should share them. Notes, tags, highlights, Journal entries, and your own cross-references merge across devices - nothing is silently overwritten, and a deletion on one device propagates to the others the same way an edit does.
 
 ## Notes
 
@@ -30,6 +30,7 @@ Once a folder is set, use **Menu → Sync → Sync Now** any time to sync immedi
 - **[[Installation]]** - installing the Snap, first launch
 - **[[AI Integration]]** - connecting your own AI endpoint for AI-assisted search
 - **[[Choosing an AI Setup]]** - which AI service and models to use, with step-by-step setups
+- **[[Talk Prep]]** - finding scriptures, talks, and articles for a talk or lesson
 - **[[Sync]]** - keeping your notes, tags, and highlights in sync across devices
 - **[[Landing Page Extras]]** - Church News, Come Follow Me, and Inspirational Message
 - **[[Journal]]** - one searchable entry per day, optionally linked to a passage

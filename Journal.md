@@ -1,12 +1,12 @@
 # Journal
 
-The Journal is one free-text entry per calendar day - a personal diary, separate from the notes and tags you attach to specific verses and chapters. It's on by default (no opt-in needed, and it never talks to the network) and reachable from its own **Journal** menu item.
+The Journal is one free-text entry per calendar day - a personal diary, separate from the notes and tags you attach to specific verses and chapters. It's on by default (no opt-in needed, and it never talks to the network) and reachable from **Journal** on the menu bar, right next to **Menu**.
 
 ![A Journal entry, linked to Alma 32:21, with Previous/Next Day navigation](images/journal.png)
 
 ## Writing an entry
 
-Open **Menu → Journal**. It always opens to today. Just start typing - the entry autosaves a moment after you stop, the same way chapter and verse notes do. There's no save button.
+Click **Journal** on the menu bar. It always opens to today. Just start typing - the entry autosaves a moment after you stop, the same way chapter and verse notes do. There's no save button.
 
 Clearing an entry's text back to empty deletes it - the same "empty means delete" convention notes use.
 
@@ -33,6 +33,7 @@ Journal entries sync across your devices through the same [[Sync]] mechanism as 
 - **[[Installation]]** - installing the Snap, first launch
 - **[[AI Integration]]** - connecting your own AI endpoint for AI-assisted search
 - **[[Choosing an AI Setup]]** - which AI service and models to use, with step-by-step setups
+- **[[Talk Prep]]** - finding scriptures, talks, and articles for a talk or lesson
 - **[[Sync]]** - keeping your notes, tags, and highlights in sync across devices
 - **[[Landing Page Extras]]** - Church News, Come Follow Me, and Inspirational Message
 - **[[Journal]]** - one searchable entry per day, optionally linked to a passage

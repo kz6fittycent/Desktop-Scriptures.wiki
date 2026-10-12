@@ -6,7 +6,7 @@ It's entirely opt-in and bring-your-own-endpoint: nothing is sent anywhere until
 
 ## Setting it up
 
-**Easiest: Menu → AI Integration → AI Setup Wizard...** finds AI servers already running on your computer (Ollama, an Ubuntu inference snap, LM Studio, and others), lets you pick a model from each one's own list, tests the connection, and turns everything on. Not sure which AI service or model to use? See **[[Choosing an AI Setup]]**, also linked from **Menu → AI Integration → AI Setup Guide...**.
+**Easiest: Menu → AI Integration → AI Setup Wizard...** finds AI servers already running on your computer (Ollama, an Ubuntu inference snap, LM Studio, and others), also offers hosted services - OpenAI, Anthropic (Claude), Google Gemini, OpenRouter, Groq, and Mistral - lets you pick a model from each one's own list, tests the connection, and turns everything on. Not sure which AI service or model to use? See **[[Choosing an AI Setup]]**, also linked from **Menu → AI Integration → AI Setup Guide...**.
 
 ![AI Setup Wizard - choosing where questions go, with two local servers found](images/ai-setup-wizard-chat.png)
 
@@ -17,7 +17,7 @@ To set things up by hand instead, open **Menu → AI Integration → AI Settings
 Fill in:
 
 - **Enable AI-assisted search** - the master opt-in switch. Leave this unchecked and nothing here ever does anything.
-- **Base URL** - your AI provider's API endpoint. Defaults to OpenAI's (`https://api.openai.com/v1`), but any OpenAI-compatible endpoint works - a locally-run server (e.g. [LM Studio](https://lmstudio.ai/), [Ollama](https://ollama.com/) with its OpenAI-compatible endpoint, [llama.cpp](https://github.com/ggml-org/llama.cpp) server) or another hosted provider.
+- **Base URL** - your AI provider's API endpoint. Defaults to OpenAI's (`https://api.openai.com/v1`), but any OpenAI-compatible endpoint works - a locally-run server (e.g. [LM Studio](https://lmstudio.ai/), [Ollama](https://ollama.com/) with its OpenAI-compatible endpoint, [llama.cpp](https://github.com/ggml-org/llama.cpp) server) or another hosted provider (Google Gemini, OpenRouter, Groq, Mistral, ...). For Anthropic's Claude, use `https://api.anthropic.com`.
 - **API Key** - your key for that endpoint. Optional - leave it blank if you're pointing at a local server that doesn't require one.
 - **Model** - the model name your endpoint expects (e.g. `gpt-4o-mini`).
 
@@ -33,6 +33,8 @@ Use the follow-up box at the bottom to refine the results without starting a new
 
 ### With a study index
 
+Whichever service you use, the app asks it for an answer in a fixed format - only numbers from the list it was shown - where the service supports that (most do), so even a small model can't reply in prose or invent a choice.
+
 Once you've built a [study index](#study-index-optional), AI-assisted search uses it automatically - and gets much better, especially with a small local model:
 
 - **The index finds the sources; the AI only chooses among them.** Without an index, the AI has to *remember* where things are, and smaller models often remember wrong (asked about the Land of Bountiful, one suggested a vision of the spirit world). With one, passages are found by meaning from Desktop Scriptures' own library, and the AI can only pick from that list - it can't introduce anything that isn't there. If the AI doesn't answer usefully, you still get the index's own best matches, with a note saying so.
@@ -47,7 +49,7 @@ The Journal of Discourses is 19th-century preaching; its use of some terms diffe
 
 ## Study index (optional)
 
-The study index lets AI features find passages by *meaning*, not just matching words - groundwork for the upcoming talk-prep helper. It covers every volume, the Journal of Discourses, Lectures on Faith, the Topical Guide, cross-references (including your own), General Conference talks and Ensign/Liahona articles (their titles and the verses they cite - never their text), and your notes. **Your Journal is never included.**
+The study index lets AI features find passages by *meaning*, not just matching words - AI-assisted search uses it, and [[Talk Prep]] needs it. It covers every volume, the Journal of Discourses, Lectures on Faith, the Topical Guide, cross-references (including your own), General Conference talks and Ensign/Liahona articles (their titles and the verses they cite - never their text), and your notes. **Your Journal is never included.**
 
 Nothing is downloaded and nothing ships with the app - it's built on your own computer, through your own endpoint, only if you choose to.
 
@@ -58,7 +60,7 @@ The AI Setup Wizard covers this too - its second step picks an embedding model, 
 Or by hand:
 
 1. In **Menu → AI Integration → AI Settings...**, under **Study index**, fill in **Embedding model** - e.g. `text-embedding-3-small` on OpenAI, or `embeddinggemma` / `nomic-embed-text` on Ollama (run `ollama pull embeddinggemma` first). Chat models and embedding models are separate.
-2. If your chat endpoint doesn't offer embeddings - a local inference snap such as `gemma3`, for example - set **Embeddings URL** to one that does (e.g. Ollama's `http://localhost:11434/v1`). Leave it blank to use the same endpoint as chat. A separate Embeddings URL only ever uses its own **Embeddings API key**, never your chat key.
+2. If your chat endpoint doesn't offer embeddings - a local inference snap such as `gemma3`, or Anthropic, for example - set **Embeddings URL** to one that does (e.g. Ollama's `http://localhost:11434/v1`). Leave it blank to use the same endpoint as chat. A separate Embeddings URL only ever uses its own **Embeddings API key**, never your chat key.
 3. Optionally set **Embedding dimensions** (e.g. `512`) if your provider supports it - OpenAI's `text-embedding-3` models do. It makes the index much smaller.
 4. Click **Test Embeddings** to confirm it works, then **OK**.
 5. Open **Menu → AI Integration → Build Study Index...**. It shows how much text will be sent (about 11 million tokens for everything) and how much disk space it'll use (about 250 MB with a local model like `embeddinggemma`, or about 210 MB with OpenAI at 512 dimensions), then click **Build**.
@@ -79,6 +81,7 @@ A hosted endpoint usually finishes in minutes; a local server without a GPU can 
 - **[[Installation]]** - installing the Snap, first launch
 - **[[AI Integration]]** - connecting your own AI endpoint for AI-assisted search
 - **[[Choosing an AI Setup]]** - which AI service and models to use, with step-by-step setups
+- **[[Talk Prep]]** - finding scriptures, talks, and articles for a talk or lesson
 - **[[Sync]]** - keeping your notes, tags, and highlights in sync across devices
 - **[[Landing Page Extras]]** - Church News, Come Follow Me, and Inspirational Message
 - **[[Journal]]** - one searchable entry per day, optionally linked to a passage

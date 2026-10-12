@@ -8,7 +8,7 @@ Desktop Scriptures' AI features run on an AI service **you** choose - a hosted o
 
 | | What it's for | Required? |
 |---|---|---|
-| **Chat model** | Reads your question in AI-assisted search and suggests where in the scriptures to look (and, later, the talk-prep helper) | Yes, for any AI feature |
+| **Chat model** | Reads your question in AI-assisted search and suggests where in the scriptures to look, and chooses talks and directions in [[Talk Prep]] | Yes, for any AI feature |
 | **Embedding model** | Builds the *study index* - see [[AI Integration]] - which lets AI features find passages by meaning, not just matching words | Optional |
 
 They're different kinds of model, and **one usually can't do the other's job**: chat models generally can't produce embeddings (or produce poor ones), and embedding models can't chat. That's why AI Settings has a separate **Embeddings URL** - the two can come from different places.
@@ -67,7 +67,21 @@ ollama pull embeddinggemma
 
 If you'd rather run just one server, setup B does the same job with Ollama alone - then you can remove the inference snap.
 
-### D. Other local servers
+### D. Anthropic (Claude), and other hosted services
+
+The AI Setup Wizard offers these by name; pick one, enter your API key, and choose a model from its list.
+
+| Service | Base URL | Embeddings for the study index? |
+|---|---|---|
+| Anthropic (Claude) - key from [console.anthropic.com](https://console.anthropic.com/) | `https://api.anthropic.com` | No - pair it with Ollama (`embeddinggemma`) or OpenAI, as in setup C |
+| Google Gemini - key from Google AI Studio | `https://generativelanguage.googleapis.com/v1beta/openai` | Yes |
+| OpenRouter - one key for many companies' models | `https://openrouter.ai/api/v1` | No |
+| Groq | `https://api.groq.com/openai/v1` | No |
+| Mistral | `https://api.mistral.ai/v1` | Yes |
+
+Each bills usage to your account with them. With Claude, the wizard suggests Anthropic's current default model (`claude-opus-5-5`); a smaller Claude model from the list costs less. Like any chat-only service, Claude needs a separate **Embeddings URL** for the study index.
+
+### E. Other local servers
 
 Anything that speaks the OpenAI-compatible API works: [LM Studio](https://lmstudio.ai/) (`http://localhost:1234/v1` - load an embedding model alongside your chat model for the study index), [llama.cpp](https://github.com/ggml-org/llama.cpp)'s server, vLLM, and so on. The AI Setup Wizard checks the usual addresses for these automatically.
 
@@ -96,6 +110,7 @@ Anything that speaks the OpenAI-compatible API works: [LM Studio](https://lmstud
 - **[[Installation]]** - installing the Snap, first launch
 - **[[AI Integration]]** - connecting your own AI endpoint for AI-assisted search
 - **[[Choosing an AI Setup]]** - which AI service and models to use, with step-by-step setups
+- **[[Talk Prep]]** - finding scriptures, talks, and articles for a talk or lesson
 - **[[Sync]]** - keeping your notes, tags, and highlights in sync across devices
 - **[[Landing Page Extras]]** - Church News, Come Follow Me, and Inspirational Message
 - **[[Journal]]** - one searchable entry per day, optionally linked to a passage

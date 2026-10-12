@@ -5,6 +5,7 @@
 - [Word Study](Word-Study)
 - [AI Integration](AI-Integration)
 - [Choosing an AI Setup](Choosing-an-AI-Setup)
+- [Talk Prep](Talk-Prep)
 - [Sync](Sync)
 - [Landing Page Extras](Landing-Page-Extras)
 - [Journal](Journal)
@@ -13,4 +14,4 @@
 - [Temple Recommend Reminder](Temple-Recommend-Reminder)
 - [Family History Reminder](Family-History-Reminder)
 
-[Report an issue](https://github.com/kz6fittycent/Desktop-Scriptures/issues)
+[Report an issue](https://github.com/kz6fittycent/Desktop-Scriptures/issues) - or, in the app, **Menu → Help → Report a Bug...** (no GitHub account needed)
