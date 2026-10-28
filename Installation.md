@@ -10,9 +10,13 @@ sudo snap install desktop-scriptures
 
 That's it - no separate database download or setup step. The full text of every supported volume ships inside the Snap itself, so the app works completely offline from the very first launch.
 
-## Windows and macOS (in testing)
+## Windows and macOS
 
-Test builds for **Windows 11** (64-bit) and **macOS on Apple Silicon** (M1 or newer) come from every change to the app. The newest is in the latest issue labeled [desktop-testing](https://github.com/kz6fittycent/Desktop-Scriptures/issues?q=label%3Adesktop-testing), with download links. Like the snap, each includes everything and works offline.
+Download **Windows 11** (64-bit) and **macOS on Apple Silicon** (M1 or newer) builds from the [latest release](https://github.com/kz6fittycent/Desktop-Scriptures/releases/latest). A new release comes out each time the Linux snap reaches stable. Like the snap, each includes everything and works offline.
+
+They don't update themselves yet. To update, download the newest release and install it over the old one; your notes and highlights stay.
+
+Want to try changes before they're released? Every change to the app also makes a test build, linked from the latest issue labeled [desktop-testing](https://github.com/kz6fittycent/Desktop-Scriptures/issues?q=label%3Adesktop-testing).
 
 The builds aren't code-signed yet, so each system asks once before opening them:
 
