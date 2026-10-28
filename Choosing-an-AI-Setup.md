@@ -75,7 +75,7 @@ The AI Setup Wizard offers these by name; pick one, enter your API key, and choo
 |---|---|---|
 | Anthropic (Claude) - key from [console.anthropic.com](https://console.anthropic.com/) | `https://api.anthropic.com` | No - pair it with Ollama (`embeddinggemma`) or OpenAI, as in setup C |
 | Google Gemini - key from Google AI Studio | `https://generativelanguage.googleapis.com/v1beta/openai` | Yes |
-| OpenRouter - one key for many companies' models | `https://openrouter.ai/api/v1` | No |
+| OpenRouter - one key for many companies' models | `https://openrouter.ai/api/v1` | Yes - the wizard suggests `openai/text-embedding-3-small` at 512 dimensions; **Refresh** lists the rest |
 | Groq | `https://api.groq.com/openai/v1` | No |
 | Mistral | `https://api.mistral.ai/v1` | Yes |
 
