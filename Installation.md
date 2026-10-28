@@ -16,8 +16,6 @@ Download **Windows 11** (64-bit) and **macOS on Apple Silicon** (M1 or newer) bu
 
 They don't update themselves, but they tell you: about once a day the app checks for a newer release, and an **Update Available** button appears on the menu bar when there is one. Click it for the download link, then install the new version over the old one - your notes, highlights, Journal, and study index stay. (Switch the check off under **Menu → View → Check for App Updates**.)
 
-Want to try changes before they're released? Every change to the app also makes a test build, linked from the latest issue labeled [desktop-testing](https://github.com/kz6fittycent/Desktop-Scriptures/issues?q=label%3Adesktop-testing).
-
 The builds aren't code-signed yet, so each system asks once before opening them:
 
 **Windows**
