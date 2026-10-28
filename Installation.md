@@ -14,6 +14,8 @@ That's it - no separate database download or setup step. The full text of every 
 
 Download **Windows 11** (64-bit) and **macOS on Apple Silicon** (M1 or newer) builds from the [latest release](https://github.com/kz6fittycent/Desktop-Scriptures/releases/latest). A new release comes out each time the Linux snap reaches stable. Like the snap, each includes everything and works offline.
 
+On a Mac with [Homebrew](https://brew.sh/), you can install it with `brew install --cask kz6fittycent/tap/desktop-scriptures` and update it with `brew upgrade --cask desktop-scriptures`; macOS still asks once (step 3 below) after each install or upgrade.
+
 They don't update themselves, but they tell you: about once a day the app checks for a newer release, and an **Update Available** button appears on the menu bar when there is one. Click it for the download link, then install the new version over the old one - your notes, highlights, Journal, and study index stay. (Switch the check off under **Menu → View → Check for App Updates**.)
 
 The builds aren't code-signed yet, so each system asks once before opening them:
