@@ -1,12 +1,12 @@
 # Word Study
 
-The **Word Study** tab, in the panel beside any chapter, shows the words behind the English: the Hebrew, Aramaic, or Greek words the King James Version translates, what the Book of Mormon's names and its own words (like *ziff*) may mean, and where its dates fall in Israel's calendar. Everything here works offline.
+The **Word Study** tab, in the panel beside any chapter, shows the words behind the English: the Hebrew, Aramaic, or Greek words the King James Version translates, what the names of the Bible, the Book of Mormon, and the Pearl of Great Price may mean, the Book of Mormon's own words (like *ziff*), and where its dates fall in Israel's calendar. Everything here works offline.
 
 ## Opening it
 
-- **Type a word** in the box at the top of the tab, such as *anointed*, *Messiah*, *Zarahemla*, *ziff*, or *seventh month*.
+- **Type a word** in the box at the top of the tab, such as *anointed*, *Messiah*, *Zarahemla*, *ziff*, *Kolob*, or *seventh month*.
 - **Right-click a word** in any chapter and choose **Look Up Original Word**.
-- **In Book of Mormon chapters, names, words, and dates are links.** Hover over a name or word to see its meaning, or over a date to see its month and holy days. Click either one to open its full card in Word Study. A plain click opens the link; dragging still selects and highlights text as usual.
+- **Names are links** in the Old and New Testaments, the Joseph Smith Translation, the Book of Mormon, and the Pearl of Great Price (Moses, Abraham, and Joseph Smith—Matthew). In the Book of Mormon, its own words and its dates are links too. Hover over a name or word to see its meaning, or over a date to see its month and holy days. Click any of them to open it in Word Study. A plain click opens the link; dragging still selects and highlights text as usual.
 
 ## Hebrew, Aramaic, and Greek words
 
@@ -17,6 +17,10 @@ Look up an English word to see each original-language word the King James Versio
 The word-by-word tags come from the CrossWire Bible Society and eBible.org's Strong's-numbered King James Version (public domain).
 
 Sources: Strong's Hebrew and Greek dictionaries in [Open Scriptures](https://github.com/openscriptures/strongs)' corrected editions (CC BY-SA), with short meanings from [STEP Bible](https://www.STEPBible.org) (Tyndale House, Cambridge; CC BY 4.0).
+
+## Bible names
+
+Every name in the King James Bible is a link, about 32,000 of them, and each leads to the Hebrew or Greek word behind it in that verse. Hovering shows what the name means, from Strong's dictionary: *Abraham*, "father of a multitude"; *Jacob*, "heel-catcher"; *Samson*, "sunlight." Where a Greek name is just a Hebrew one in another form, its meaning comes from the Hebrew (*John*, "Jehovah-favored"). About one name in six has no meaning shown, because Strong's calls its origin uncertain or foreign (*Aaron*, *Pharaoh*). Words the Bible also uses in lowercase, like *God* and *LORD*, aren't linked. In the Joseph Smith Translation, a name is linked wherever the King James Version's matching chapter links it.
 
 ## Book of Mormon names
 
@@ -37,6 +41,16 @@ A card shows:
 - **Related names**: names sharing consonants or an element, such as *m-l-k*, "king" (Melek, Mulek, Amlici...). Click one to open its card.
 - **A reminder for uncertain meanings.** Moroni wrote that the Nephites altered their language "according to our manner of speech" (Mormon 9:32-34), and Hebrew in Lehi's day was written without vowels, so a name's consonants are a surer guide than its vowels. Jaredite names carry their own note: their language is older than the Nephites' and unknown today (Ether 1:33-35).
 - **A link to the name's page** in BYU's [Book of Mormon Onomasticon](https://onoma.lib.byu.edu), which gathers the scholarly proposals. The meanings here are this project's own short summaries, linked rather than copied.
+
+## Pearl of Great Price names
+
+Every name in Moses, Abraham, and Joseph Smith—Matthew has a card, built the same way as the Book of Mormon's: 89 of them. The 65 that also appear in the Bible show their Hebrew or Greek entry. The rest are researched from the Onomasticon, which covers these names too:
+
+- **Defined in the text.** Abraham explains several names himself: *Shinehah*, the sun; *Kokob*, star; *Olea*, the moon; *Kokaubeam*, stars (Abraham 3:13); *gnolaum*, eternal (Abraham 3:18); *Rahleenos*, hieroglyphics (Abraham 1:14); *Egyptus*, Egypt, "that which is forbidden" (Abraham 1:23).
+- **Proposed meanings** for the rest, such as *Kolob* ("near," which Abraham 3:3 gives as its reason), *Mahijah* (compared with Mahawai, who questions Enoch in the Book of Giants from the Dead Sea Scrolls), and the idolatrous gods *Elkenah*, *Korash*, and *Mahmackrah*.
+- **Meaning unknown** for *Shulon*, *Shum*, and *Hanannihah*.
+
+A name found in both books has a card for each, and Word Study opens the one for the book you're reading. *Jershon* is a Nephite land and also a place on Abraham's road to Canaan. *Shum* is a land Enoch saw, and *shum* is also a Nephite gold measure. Joseph Smith—History isn't linked: its names (Palmyra, Oliver Cowdery) are people and places of Joseph Smith's own day.
 
 ## Book of Mormon words
 
